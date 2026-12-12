@@ -10,9 +10,10 @@ import type * as ThreeSubset from './three-subset.js';
 declare global {
     const L: typeof Leaflet;
     // var, so that globalThis and window have them as properties too.
-    var THREE: typeof ThreeSubset;
-    var netlistsvg: typeof Netlistsvg;
-    var openroadSkin: string;
+    // Undefined in a saved report, which does not load vendor-globals.js.
+    var THREE: typeof ThreeSubset | undefined;
+    var netlistsvg: typeof Netlistsvg | undefined;
+    var openroadSkin: string | undefined;
 
     interface Window {
         __lastSchematic: unknown;
