@@ -102,6 +102,13 @@ eslint_test(
     ],
 )
 
+# Generated next to the sources it checks; listed here so that
+# //openroad/web/test/... runs it too.
+test_suite(
+    name = "checkjs_test",
+    tests = ["//openroad/web:checkjs_typecheck_test"],
+)
+
 test_suite(
     name = "cpp_tests",
     tests = [
